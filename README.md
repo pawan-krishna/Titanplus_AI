@@ -158,3 +158,4 @@ You can develop and test for free with:
 - Your local backend during development
 
 Publishing to the App Store is separate from local Expo Go testing and requires an Apple Developer account.
+"# Titanplus_AI" 
