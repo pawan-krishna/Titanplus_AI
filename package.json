@@ -1,0 +1,12 @@
+{
+  "name": "titanpulse-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI fitness, nutrition, and physique coaching app with an Expo mobile client and MongoDB backend.",
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:start": "npm --prefix backend start",
+    "mobile:start": "npm --prefix mobile start",
+    "mobile:ios": "npm --prefix mobile run ios"
+  }
+}

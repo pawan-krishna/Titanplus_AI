@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "TitanPulse AI",
+    "slug": "titanpulse-ai",
+    "scheme": "titanpulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#000000",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.titanpulse.ai",
+      "infoPlist": {
+        "NSCameraUsageDescription": "TitanPulse AI uses your camera to scan meals and physique photos for AI coaching.",
+        "NSPhotoLibraryUsageDescription": "TitanPulse AI uses selected photos to estimate food macros and create AI coaching plans.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      },
+      "package": "app.titanpulse.ai",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "TitanPulse AI uses selected photos to estimate food macros and create AI coaching plans.",
+          "cameraPermission": "TitanPulse AI uses your camera to scan meals and physique photos for AI coaching."
+        }
+      ],
+      "expo-secure-store",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a9c81ef7-0225-4c74-9c37-160732c1da3d"
+      }
+    }
+  }
+}
